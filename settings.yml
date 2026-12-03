@@ -14,7 +14,6 @@ search:
   safe_search: 0
   autocomplete: ""
   formats:
-    - html
     - json
   suspended_times:
     SearxEngineAccessDenied: 300
@@ -40,12 +39,12 @@ engines:
 
   - name: wikipedia
     weight: 1.5
-    disabled: false
+    disabled: true
 
   - name: github
     weight: 1.4
-    disabled: false
+    disabled: true
 
   - name: stackoverflow
     weight: 1.2
-    disabled: false
+    disabled: true
